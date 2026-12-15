@@ -124,6 +124,20 @@
     .timeline ul { margin: 0; padding-left: 20px; }
     .timeline ul li { margin-bottom: 6px; }
 
+
+    /* Beyond work */
+    .fun-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    @media (max-width: 960px) { .fun-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .fun-grid { grid-template-columns: 1fr; } }
+    .fun { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); }
+    .fun.feature { grid-column: span 2; background: #241B2F; color: #F4EEF8; border-color: #241B2F; }
+    @media (max-width: 560px) { .fun.feature { grid-column: span 1; } }
+    .fun .icon { font-size: 30px; line-height: 1; display: block; margin-bottom: 12px; }
+    .fun h3 { margin: 0 0 8px; font-size: 19px; }
+    .fun p { margin: 0; font-size: 16px; color: var(--ink-muted); }
+    .fun.feature p { color: #D9CCE3; }
+    .fun .status { display: inline-block; margin-top: 14px; font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 999px; background: #3B2C4A; color: #F4EEF8; }
+
     /* Contact */
     .contact { text-align: center; }
     .contact .lede { margin: 0 auto 28px; }
@@ -142,6 +156,7 @@
           <li><a href="#work">Work</a></li>
           <li><a href="#about">About</a></li>
           <li class="hide-sm"><a href="#experience">Experience</a></li>
+          <li class="hide-sm"><a href="#beyond">Beyond work</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -331,6 +346,41 @@
           </li>
         </ol>
         <p class="note">B.S., North Carolina State University</p>
+      </div>
+    </section>
+
+    <section id="beyond" aria-labelledby="beyond-title">
+      <div class="wrap">
+        <h2 id="beyond-title">When I'm not working</h2>
+        <p class="section-intro">What I'll happily talk your ear off about.</p>
+        <div class="fun-grid">
+          <article class="fun feature">
+            <span class="icon" aria-hidden="true">🔦</span>
+            <h3>The Long Way Back</h3>
+            <p>A short first-person horror game I'm making in Unity. A camper ignores the storm forecast and has to take the long way back through dark, flooded Nordic mountains, with only a flashlight between him and the thing that's following him through the trees.</p>
+            <span class="status">In development</span>
+          </article>
+          <article class="fun">
+            <span class="icon" aria-hidden="true">🐈</span>
+            <h3>2¾ cats</h3>
+            <p>Two cats, plus one very confident three-legged cat who counts as ¾ and does not care.</p>
+          </article>
+          <article class="fun">
+            <span class="icon" aria-hidden="true">🍜</span>
+            <h3>Certified foodie</h3>
+            <p>I keep a rated list of every decent restaurant I've ever eaten at. Ask me for a recommendation.</p>
+          </article>
+          <article class="fun">
+            <span class="icon" aria-hidden="true">🎨</span>
+            <h3>Painting</h3>
+            <p>My favorite way to make something with no tickets, no deadlines and no code review.</p>
+          </article>
+          <article class="fun">
+            <span class="icon" aria-hidden="true">👻</span>
+            <h3>Horror games</h3>
+            <p>The scarier the better. It's research for my own game, obviously.</p>
+          </article>
+        </div>
       </div>
     </section>
 
